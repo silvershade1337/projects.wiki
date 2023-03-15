@@ -1,4 +1,3 @@
-# **The Beginning of my Programming Journey**
 In April of 2020, I had completed my 10th Grade exams. Me and my friends decided to learn programming, since it would enable us to make cool things like Bots for Discord and Desktop applications, not particularly because of the jobs in IT.
 
 I first started on YouTube with a 6-hour Python course by Mosh Hamedani.
